@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Confirmacion">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:title="Confirmación del pedido"
+        app:titleCentered="true"
+        app:titleTextColor="@color/white"
+        android:background="?attr/colorPrimary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cvConfirmacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:backgroundTint="@color/PastelLilac"
+        app:cardElevation="8dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvNameLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre completo:"
+                android:layout_marginTop="12dp"
+                android:layout_marginStart="11dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:textStyle="bold">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvDireccionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dirección:"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="11dp"
+                app:layout_constraintTop_toBottomOf="@id/tvNameLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                android:textStyle="bold">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvDniLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dni:"
+                app:layout_constraintTop_toBottomOf="@id/tvDireccionLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="11dp"
+                android:textStyle="bold">
+            </TextView>
+
+
+            <TextView
+                android:id="@+id/tvProductoLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre del producto:"
+                app:layout_constraintTop_toBottomOf="@id/tvDniLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="11dp"
+                android:textStyle="bold">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvCantidadLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cantidad:"
+                app:layout_constraintTop_toBottomOf="@id/tvProductoLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="11dp"
+                android:textStyle="bold">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvInstruccionesLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Instrucciones:"
+                app:layout_constraintTop_toBottomOf="@id/tvCantidadLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="11dp"
+                android:layout_marginBottom="12dp"
+                android:textStyle="bold">
+            </TextView>
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre ingresado"
+                android:layout_marginStart="30dp"
+                app:layout_constraintTop_toTopOf="@id/tvNameLabel"
+                app:layout_constraintStart_toEndOf="@id/tvNameLabel">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvDireccion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Direccion ingresada"
+                app:layout_constraintTop_toTopOf="@id/tvDireccionLabel"
+                app:layout_constraintStart_toStartOf="@id/tvName">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvDni"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dni ingresado"
+                app:layout_constraintTop_toTopOf="@id/tvDniLabel"
+                app:layout_constraintStart_toStartOf="@id/tvDireccion">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvProducto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Producto ingresado"
+                app:layout_constraintTop_toTopOf="@id/tvProductoLabel"
+                app:layout_constraintStart_toStartOf="@id/tvDni">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvCantidad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cantidad ingresada"
+                app:layout_constraintTop_toTopOf="@id/tvCantidadLabel"
+                app:layout_constraintStart_toStartOf="@id/tvProducto">
+            </TextView>
+
+            <TextView
+                android:id="@+id/tvInstrucciones"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Instrucciones ingresadas"
+                app:layout_constraintTop_toTopOf="@id/tvInstruccionesLabel"
+                app:layout_constraintStart_toStartOf="@id/tvCantidad">
+            </TextView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnModificarDatos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:layout_marginHorizontal="16dp"
+        android:text="Modificar Datos"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        app:layout_constraintBottom_toTopOf="@id/btnConfirmarPedido"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfirmarPedido"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="30dp"
+        android:text="Confirmar Pedido"
+        style="@style/Widget.Material3.Button.IconButton.Filled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:backgroundTint="@color/Amber500"
+        android:textColor="?attr/colorPrimary"
+        android:textStyle="bold"
+
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
