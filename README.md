@@ -53,11 +53,11 @@ app/
 ---
 ## Organización del proyecto
 
--Cada Activity representa una pantalla
--La navegación se realiza usando Intents
--Los datos se transfieren mediante putExtra()
--La lógica se mantiene dentro de cada Activity
--No se utiliza arquitectura MVVM ni capas adicionales
+- Cada Activity representa una pantalla
+- La navegación se realiza usando Intents
+- Los datos se transfieren mediante putExtra()
+- La lógica se mantiene dentro de cada Activity
+- No se utiliza arquitectura MVVM ni capas adicionales
 ---
 ## Tecnologías utilizadas
 
@@ -66,26 +66,26 @@ IDE: Android Studio
 Diseño UI: XML + Material Design
 Compatibilidad: Android API 26+
 Componentes:
--ConstraintLayout
--MaterialToolbar
--TextInputLayout
--Snackbar
--Navegación: Intents
+- ConstraintLayout
+- MaterialToolbar
+- TextInputLayout
+- Snackbar
+- Navegación: Intents
 
 ---
 ## Flujo de la aplicación
 
--El usuario ingresa sus datos en la pantalla principal
--Se validan los campos obligatorios
--Se envía la información a la pantalla de detalle
--El usuario confirma el pedido
--Se muestra un mensaje de confirmación
+- El usuario ingresa sus datos en la pantalla principal
+- Se validan los campos obligatorios
+- Se envía la información a la pantalla de detalle
+- El usuario confirma el pedido
+- Se muestra un mensaje de confirmación
 
 ---
 ## Posibles mejoras futuras
 
--Implementar patrón MVVM
--Uso de ViewModel y LiveData
--Validaciones más avanzadas
--Persistencia de datos con Room
--Navegación con Navigation Component
+- Implementar patrón MVVM
+- Uso de ViewModel y LiveData
+- Validaciones más avanzadas
+- Persistencia de datos con Room
+- Navegación con Navigation Component
